@@ -1,0 +1,1 @@
+The **smart policy document** is developed by [Reprex](https://reprex.nl/), a Netherlands-based, international reproducible reserach company. Concept and technical development:  [Daniel Antal](https://reprex.nl/authors/daniel_antal/).  Service and UX design: [Borbala Domotorfy](https://reprex.nl/authors/borbala_domotorfy/)   
